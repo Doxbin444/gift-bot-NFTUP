@@ -8,7 +8,7 @@ ADMIN_ID = int(os.getenv("ADMIN_ID"))
 
 bot = telebot.TeleBot(BOT_TOKEN)
 
-CHANCE = 100
+CHANCE = 0.1
 COOLDOWN = 3600
 last_drop_time = {}
 
