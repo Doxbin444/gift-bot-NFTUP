@@ -5,8 +5,8 @@ import time
 import os
 
 # Берем токен и ID из переменных окружения Bothost (безопасно)
-BOT_TOKEN = os.getenv("9153996072:AAFHt9ZwEc5Iz4zD5pnefY_rF9qKhgDDVf0")
-ADMIN_ID = int(os.getenv("7748053828"))
+BOT_TOKEN = os.getenv("BOT_TOKEN")
+ADMIN_ID = int(os.getenv("ADMIN_ID"))
 
 bot = telebot.TeleBot(BOT_TOKEN)
 
