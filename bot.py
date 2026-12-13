@@ -4,21 +4,19 @@ import random
 import time
 import os
 
-# Берем токен и ID из переменных окружения Bothost (безопасно)
 BOT_TOKEN = os.getenv("BOT_TOKEN")
 ADMIN_ID = int(os.getenv("ADMIN_ID"))
 
 bot = telebot.TeleBot(BOT_TOKEN)
 
-CHANCE = 100  # Шанс 0.1%
-COOLDOWN = 3600  # 1 час
+CHANCE = 100  # Временно 100% для теста! Потом поменяешь на 0.1
+COOLDOWN = 3600
 last_drop_time = {}
 
 @bot.message_handler(content_types=['text', 'photo', 'video', 'sticker'])
 def handle_message(message):
     if message.text and message.text.startswith('/'):
         return
-    
     if message.from_user.is_bot:
         return
         
